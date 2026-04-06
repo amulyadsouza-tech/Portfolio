@@ -1,0 +1,12 @@
+# dependencies
+node_modules
+SeaGlider/node_modules
+
+# next.js
+.next
+
+# env files
+.env
+
+# build files
+dist
